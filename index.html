@@ -379,17 +379,26 @@
     setInterval(updateCountdown, 1000);
     updateCountdown(); // Initial update
     
-    // URL parameter handling
+    // Get all URL parameters from the current page
     const urlParams = new URLSearchParams(window.location.search);
-    const tttParam = urlParams.get('TTT') || 'Z3kooLZoPDhwxB1SkmFlzNjXRSwXOlOfvQJDRoz7h5U%3D';
-    const s1Param = urlParams.get('s1') || '';
     
-    // Construct button URL
-    const buttonUrl = `https://t.afftrackr.com/?TTT=${tttParam}&s1=${s1Param}`;
+    // Your button's base URL (can be different each time)
+    const baseButtonUrl = 'https://t.afftrackr.com/?TTT=Z3kooLZoPDhwxB1SkmFlzNjXRSwXOlOfvQJDRoz7h5U%3D&s1=';
+    
+    // Parse the base URL to get its existing parameters
+    const buttonUrlObj = new URL(baseButtonUrl);
+    
+    // Add/override with all parameters from the current page URL
+    urlParams.forEach((value, key) => {
+      buttonUrlObj.searchParams.set(key, value);
+    });
+    
+    // Get the final URL
+    const finalButtonUrl = buttonUrlObj.toString();
     
     // Set button click handler
     document.getElementById('ctaButton').addEventListener('click', function() {
-      window.open(buttonUrl, '_blank');
+      window.open(finalButtonUrl, '_blank');
     });
   </script>
 </body>
