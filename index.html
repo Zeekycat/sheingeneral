@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cash Rewards – Quick Start Guide</title>
+  <meta name="description" content="Learn how to complete simple deals and earn cash rewards quickly. Quick start steps, FAQs, and a live countdown." />
+  <meta name="author" content="Lovable" />
+  
+  <link rel="canonical" href="/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <meta property="og:title" content="Cash Rewards – Quick Start Guide" />
+  <meta property="og:description" content="Complete simple deals and earn cash rewards. Clear steps and FAQs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@lovable_dev" />
+  <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: hsl(0 0% 100%);
+      color: hsl(0 0% 0%);
+      line-height: 1.5;
+    }
+    
+    .container {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1rem;
+    }
+    
+    @media (min-width: 768px) {
+      .container {
+        padding: 3.5rem 1rem;
+      }
+    }
+    
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    
+    .logo {
+      width: 6rem;
+      height: 6rem;
+      object-fit: contain;
+    }
+    
+    .card {
+      background-color: hsl(0 0% 100%);
+      border: 1px solid hsl(0 0% 90%);
+      border-radius: 0.5rem;
+      box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    }
+    
+    .card-content {
+      padding: 1.5rem;
+    }
+    
+    .countdown-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 24rem;
+      margin: 0 auto 1rem;
+      padding: 0.5rem 1rem;
+      background-color: hsl(0 0% 0%);
+      color: hsl(0 0% 100%);
+      border-radius: 9999px;
+      box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    }
+    
+    .countdown-text {
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.025em;
+      margin-left: 0.5rem;
+    }
+    
+    .section-card {
+      margin-bottom: 1.5rem;
+    }
+    
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    
+    .section-title {
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+    
+    .steps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem;
+      background-color: hsl(0 0% 96%);
+      border-radius: 0.375rem;
+    }
+    
+    .step-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.25rem;
+      height: 1.25rem;
+      margin-top: 0.125rem;
+      background-color: hsl(0 0% 0%);
+      color: hsl(0 0% 100%);
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+    
+    .step-icon svg {
+      width: 1rem;
+      height: 1rem;
+    }
+    
+    .step-content {
+      flex: 1;
+    }
+    
+    .step-title {
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    
+    .step-subtitle {
+      font-size: 0.75rem;
+      color: hsl(0 0% 45%);
+    }
+    
+    .cta-button {
+      width: 100%;
+      padding: 0.75rem 1.5rem;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: hsl(0 0% 100%);
+      background: linear-gradient(135deg, hsl(0 0% 0%), hsl(0 0% 15%));
+      border: none;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: filter 0.2s, transform 0.2s;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+      margin-bottom: 1.5rem;
+    }
+    
+    .cta-button:hover {
+      filter: brightness(1.1);
+    }
+    
+    .cta-button:active {
+      filter: brightness(0.95);
+    }
+    
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    
+    .faq-item {
+      padding: 0.75rem;
+      background-color: hsl(0 0% 96%);
+      border-radius: 0.375rem;
+    }
+    
+    .faq-question {
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    
+    .faq-answer {
+      font-size: 0.75rem;
+      color: hsl(0 0% 45%);
+    }
+    
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="sr-only">
+    <h1>Cash Rewards Quick Start Guide</h1>
+  </header>
+  
+  <main class="container">
+    <section>
+      <!-- Logo -->
+      <div class="logo-container">
+        <img
+          src="/lovable-uploads/5ccd7047-e259-42d0-afb8-faa546006f77.png"
+          alt="Company logo"
+          class="logo"
+        />
+      </div>
+      
+      <!-- Main Card -->
+      <div class="card">
+        <div class="card-content">
+          <!-- Countdown -->
+          <div class="countdown-pill">
+            <span role="img" aria-label="alarm clock">⏰</span>
+            <span class="countdown-text" id="countdown">29:57</span>
+          </div>
+          
+          <!-- Quick Start Guide -->
+          <div class="card section-card">
+            <div class="card-content">
+              <div class="section-header">
+                <h2 class="section-title">Quick Start Guide →</h2>
+              </div>
+              
+              <ul class="steps-list">
+                <li class="step-item">
+                  <span class="step-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <div class="step-content">
+                    <div class="step-title">Complete 2–3 required deals</div>
+                    <div class="step-subtitle">Earn up to $1000</div>
+                  </div>
+                </li>
+                <li class="step-item">
+                  <span class="step-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <div class="step-content">
+                    <div class="step-title">Provide a valid email address</div>
+                    <div class="step-subtitle">For instant notification</div>
+                  </div>
+                </li>
+                <li class="step-item">
+                  <span class="step-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <div class="step-content">
+                    <div class="step-title">Enjoy your reward!</div>
+                    <div class="step-subtitle">Required</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          
+          <!-- CTA Button -->
+          <button class="cta-button" id="ctaButton">
+            Start Earning Now 🌟
+          </button>
+          
+          <!-- FAQ -->
+          <div class="card">
+            <div class="card-content">
+              <div class="section-header">
+                <h2 class="section-title">Common Questions →</h2>
+              </div>
+              
+              <div class="faq-list">
+                <div class="faq-item">
+                  <div class="faq-question">How long do the deals take?</div>
+                  <div class="faq-answer">Quick 10–20 minute completion time per deal</div>
+                </div>
+                <div class="faq-item">
+                  <div class="faq-question">What are deals?</div>
+                  <div class="faq-answer">Simple tasks like app downloads, surveys, or trial subscriptions with specific reward goals</div>
+                </div>
+                <div class="faq-item">
+                  <div class="faq-question">How many deals do I need?</div>
+                  <div class="faq-answer">Complete as many as you want – rewards sent upon completion</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long do the deals take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quick 10–20 minute completion time per deal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are deals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Simple tasks like app downloads, surveys, or trial subscriptions with specific reward goals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many deals do I need?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Complete as many as you want – rewards are sent upon completion."
+        }
+      }
+    ]
+  }
+  </script>
+  
+  <!-- JavaScript -->
+  <script>
+    // Countdown timer
+    let secondsLeft = 30 * 60 - 3; // 29:57
+    
+    function formatTime(totalSeconds) {
+      const m = Math.floor(totalSeconds / 60).toString().padStart(2, '0');
+      const s = (totalSeconds % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+    
+    function updateCountdown() {
+      const countdownEl = document.getElementById('countdown');
+      if (countdownEl) {
+        countdownEl.textContent = formatTime(secondsLeft);
+        if (secondsLeft > 0) {
+          secondsLeft--;
+        }
+      }
+    }
+    
+    // Update countdown every second
+    setInterval(updateCountdown, 1000);
+    updateCountdown(); // Initial update
+    
+    // URL parameter handling
+    const urlParams = new URLSearchParams(window.location.search);
+    const tttParam = urlParams.get('TTT') || 'Z3kooLZoPDhwxB1SkmFlzNjXRSwXOlOfvQJDRoz7h5U%3D';
+    const s1Param = urlParams.get('s1') || '';
+    
+    // Construct button URL
+    const buttonUrl = `https://t.afftrackr.com/?TTT=${tttParam}&s1=${s1Param}`;
+    
+    // Set button click handler
+    document.getElementById('ctaButton').addEventListener('click', function() {
+      window.open(buttonUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
